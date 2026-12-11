@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="24dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Бағдарлама туралы" android:textSize="26sp" android:textStyle="bold"
+        android:textColor="@color/text"/>
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="16dp" android:background="@drawable/card" android:padding="18dp"
+        android:lineSpacingExtra="4dp" android:textSize="16sp" android:textColor="@color/text"
+        android:text="«Қазақша Викторина» — Қазақстанның тарихы, географиясы және мәдениеті туралы сұрақтардан тұратын мобильді қосымша.\n\n• Әр ойында 10 сұрақ, кездейсоқ ретпен\n• Әр сұраққа 4 жауап нұсқасы\n• Дұрыс жауапқа +1 ұпай\n• Ең жақсы нәтиже телефон жадында сақталады\n\nТілі: Kotlin\nОрта: Android Studio"/>
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="20dp" android:gravity="center"
+        android:text="@string/author" android:textSize="18sp" android:textStyle="bold"
+        android:textColor="@color/primary_dark"/>
+
+    <Button android:id="@+id/btnBack" style="@style/Btn" android:layout_marginTop="24dp"
+        android:text="← Артқа"/>
+</LinearLayout>

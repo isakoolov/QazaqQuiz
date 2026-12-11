@@ -1,0 +1,10 @@
+<resources>
+    <color name="primary">#00AFCA</color>
+    <color name="primary_dark">#00869B</color>
+    <color name="gold">#FEC50C</color>
+    <color name="bg">#F3FAFC</color>
+    <color name="text">#1B2A33</color>
+    <color name="correct">#2E9E5B</color>
+    <color name="wrong">#D64545</color>
+    <color name="white">#FFFFFF</color>
+</resources>

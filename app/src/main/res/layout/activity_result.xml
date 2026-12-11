@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center" android:padding="24dp">
+
+    <TextView android:id="@+id/tvEmoji" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:textSize="64sp"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Нәтиже" android:textSize="26sp" android:textStyle="bold"
+        android:textColor="@color/text"/>
+    <TextView android:id="@+id/tvResult" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:layout_marginTop="10dp"
+        android:textSize="40sp" android:textStyle="bold" android:textColor="@color/primary_dark"/>
+    <TextView android:id="@+id/tvComment" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="center"
+        android:textSize="17sp" android:textColor="@color/text"/>
+    <TextView android:id="@+id/tvBestResult" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:layout_marginTop="16dp"
+        android:textSize="16sp" android:textColor="@color/text"/>
+
+    <Button android:id="@+id/btnAgain" style="@style/Btn" android:layout_marginTop="28dp"
+        android:text="↻  Қайта ойнау"/>
+    <Button android:id="@+id/btnHome" style="@style/Btn" android:text="⌂  Басты бет"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="24dp" android:text="@string/author"
+        android:textSize="14sp" android:textStyle="italic" android:textColor="@color/text"/>
+</LinearLayout>
